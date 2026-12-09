@@ -17,9 +17,9 @@ export const SINTOMAS: Sintoma[] = [
     curto: "copiamos dados de um sistema para outro na mão",
   },
   {
-    id: "planilha",
-    texto: "A planilha mais importante da empresa se chama algo como `final_v3_agora_vai.xlsx`.",
-    curto: "a operação depende de uma planilha crítica",
+    id: "gargalo",
+    texto: "Uma rotina da empresa leva dias para fechar, e o resto do trabalho espera por ela.",
+    curto: "uma rotina leva dias para fechar e vira gargalo",
   },
   {
     id: "portais",
