@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { MarcaIve } from "@/componentes/MarcaIve";
 import { PontoFinal } from "@/componentes/PontoFinal";
 import { Revela } from "@/componentes/Revela";
 import { Esfera } from "@/componentes/telas/Esfera";
@@ -31,7 +32,7 @@ export function Laboratorio() {
             ao limite antes de chegarem aos clientes.
           </p>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-relaxed text-fraco">
-            O primeiro é a I.V.E, um modelo de IA que enxerga a tela e executa tarefas de escritório. Ela
+            O primeiro é a ive, um modelo de IA que enxerga a tela e executa tarefas de escritório. Ela
             nasceu resolvendo planilha, boleto e CNPJ, que é o tipo de trabalho que a iPEX automatiza todo
             dia.
           </p>
@@ -48,7 +49,9 @@ export function Laboratorio() {
             </div>
             <div className="flex flex-col justify-between gap-8 p-6 sm:p-8">
               <div>
-                <h3 className="font-titulo text-[44px] font-[760] leading-none tracking-[-0.03em] [font-stretch:80%]">I.V.E</h3>
+                <h3>
+                  <MarcaIve className="h-9" />
+                </h3>
                 <p className="mt-5 text-[16px] leading-relaxed text-fraco">
                   Um modelo de IA que trabalha na sua tela. Lê a planilha aberta, preenche o campo, confere o
                   boleto e mostra cada passo enquanto faz. Você interrompe quando quiser.
