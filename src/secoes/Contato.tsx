@@ -153,7 +153,7 @@ export function Contato() {
                   {custo && (
                     <Levado tirar={() => registrarCusto(null)}>{`calculadora: ${decimal.format(custo.horasMes)} h por mês`}</Levado>
                   )}
-                  {querIVE && <Levado tirar={() => marcarIVE(false)}>quero testar a I.V.E</Levado>}
+                  {querIVE && <Levado tirar={() => marcarIVE(false)}>quero testar a ive</Levado>}
                 </ul>
               ) : (
                 <p className="mt-3 max-w-[56ch] text-[15px] leading-relaxed text-apagado">
