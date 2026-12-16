@@ -149,8 +149,14 @@ type Geometria = {
 };
 
 const ORBITAS: IdOrbita[] = ["web", "apps", "ia"];
-/** Folga em volta do sistema, em px, para os rótulos caberem. */
-const FOLGA = { cima: 30, baixo: 12, esq: 12, dir: 36 };
+/** Folga em volta do sistema, em px: à direita, para o rótulo "IA" caber. */
+const FOLGA = { cima: 0, baixo: 0, esq: 0, dir: 12 };
+/**
+ * Até onde vai o brilho do cubo da IA, em unidades do mundo: o lado (12),
+ * crescido quando a camada está ativa (1.2), vezes o raio do brilho (2.6).
+ * Entra na caixa do sistema, senão a borda do canvas corta o brilho.
+ */
+const MARGEM_BRILHO = 12 * 1.2 * 2.6;
 /** Até quantos px de distância o ponteiro ainda pega uma órbita. */
 const PEGA = 18;
 
@@ -182,10 +188,11 @@ function geometria(larg: number, alt: number): Geometria | null {
   let d0 = Infinity;
   let d1 = -Infinity;
   for (const c of crus) {
-    x0 = Math.min(x0, c.x);
-    x1 = Math.max(x1, c.x);
-    y0 = Math.min(y0, c.y);
-    y1 = Math.max(y1, c.y);
+    const m = c.orbita === "ia" ? MARGEM_BRILHO * c.f : 0;
+    x0 = Math.min(x0, c.x - m);
+    x1 = Math.max(x1, c.x + m);
+    y0 = Math.min(y0, c.y - m);
+    y1 = Math.max(y1, c.y + m);
     d0 = Math.min(d0, c.d);
     d1 = Math.max(d1, c.d);
   }
