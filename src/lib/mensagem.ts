@@ -56,7 +56,7 @@ export function montarMensagem(r: Rascunho): string {
     ]);
   }
 
-  if (r.querIVE) blocos.push(["Também quero testar a I.V.E quando ela abrir."]);
+  if (r.querIVE) blocos.push(["Também quero testar a ive quando ela abrir."]);
 
   return blocos.map((b) => b.join("\n")).join("\n\n");
 }
