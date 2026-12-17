@@ -388,8 +388,10 @@
   }
   .cabecalho.rolou {
     background: color-mix(in srgb, var(--fundo) 84%, transparent);
-    backdrop-filter: blur(10px);
+    /* O prefixado vem ANTES: na ordem inversa, o minificador do build joga
+       fora o padrão, e o desfoque some no site publicado. */
     -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
     border-bottom-color: var(--linha);
   }
 
