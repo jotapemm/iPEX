@@ -388,8 +388,8 @@
   }
   .cabecalho.rolou {
     background: color-mix(in srgb, var(--fundo) 84%, transparent);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-bottom-color: var(--linha);
   }
 
